@@ -8,15 +8,15 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| dist/knowledge-admin-training-3181.pptx | 课件源文件，29 页，每页含讲师备注 |
-| dist/knowledge-admin-training-3181.pdf | 同版 PDF，29 页，用于打印与分发 |
+| release/knowledge-admin-training-3181.pptx | 课件源文件，29 页，每页含讲师备注 |
+| release/knowledge-admin-training-3181.pdf | 同版 PDF，29 页，用于打印与分发 |
 | speaker-notes/speaker-notes.md | 讲师备注逐页导出，可直接打印给讲师 |
 | docs/wireframes/wf-01 至 wf-09.png | 9 张线框示意图，16:9，纯矢量绘制 |
 | wireframes/wireframes.py | 线框示意图源文件（matplotlib） |
-| build/deck_content.py | 课件内容与讲师备注的单一数据源 |
-| build/build_deck.py | 生成 PPTX 的脚本 |
-| build/export_pdf.py | 调用本机 PowerPoint 导出 PDF |
-| build/export_notes.py | 从 PPTX 导出讲师备注 Markdown |
+| generator/deck_content.py | 课件内容与讲师备注的单一数据源 |
+| generator/build_deck.py | 生成 PPTX 的脚本 |
+| generator/export_pdf.py | 调用本机 PowerPoint 导出 PDF |
+| generator/export_notes.py | 从 PPTX 导出讲师备注 Markdown |
 | scripts/verify_pptx.py | 一键校验脚本，逐条对应 AC1 至 AC4 |
 
 ## 环境与依赖
@@ -32,9 +32,9 @@
 ## 一键复现
 
     python wireframes/wireframes.py --out docs/wireframes
-    python build/build_deck.py
-    python build/export_notes.py
-    python build/export_pdf.py
+    python generator/build_deck.py
+    python generator/export_notes.py
+    python generator/export_pdf.py
     python scripts/verify_pptx.py
 
 前四条命令重新生成线框图、PPTX、讲师备注与 PDF；最后一条做全量校验，输出
@@ -44,10 +44,10 @@ docs/checks/verify.log 与 docs/checks/ac-evidence.log，全部通过时退出�
 
 ## 目录结构
 
-    build/            课件内容、生成脚本、PDF 与备注导出
+    generator/            课件内容、生成脚本、PDF 与备注导出
     wireframes/       线框示意图源文件（matplotlib）
     scripts/          校验脚本
-    dist/             PPTX、PDF 与页级清单 deck-manifest.json
+    release/             PPTX、PDF 与页级清单 deck-manifest.json
     speaker-notes/    讲师备注 Markdown
     docs/wireframes/  线框图 PNG
     docs/checks/      校验日志与 AC 证据
@@ -56,7 +56,7 @@ docs/checks/verify.log 与 docs/checks/ac-evidence.log，全部通过时退出�
 
 ### AC1 课件 25 至 30 页，每页都有讲师备注
 
-- 入口：dist/knowledge-admin-training-3181.pptx
+- 入口：release/knowledge-admin-training-3181.pptx
 - 实测：29 页；29 页全部有备注，最短 100 字，合计 3476 字（数字由 scripts/verify_pptx.py 现算）
 - 证据：docs/checks/verify.log 的 C1 与 C2 两项；docs/checks/ac-evidence.log 第 1 行
 

@@ -1,0 +1,247 @@
+{
+  "slides": 29,
+  "chapter_pages": {
+    "1": 4,
+    "2": 6,
+    "3": 8,
+    "4": 12,
+    "5": 16,
+    "6": 23,
+    "7": 25,
+    "8": 27
+  },
+  "items": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "chapter": null,
+      "title": "知识管理员培训",
+      "image": null,
+      "notes_chars": 153
+    },
+    {
+      "page": 2,
+      "kind": "bullets",
+      "chapter": null,
+      "title": "课程目标与时间安排",
+      "image": null,
+      "notes_chars": 109
+    },
+    {
+      "page": 3,
+      "kind": "toc",
+      "chapter": null,
+      "title": "课程目录",
+      "image": null,
+      "notes_chars": 126
+    },
+    {
+      "page": 4,
+      "kind": "bullets",
+      "chapter": 1,
+      "title": "第 1 章 知识库的作用：AI 助手回答带出处的前提",
+      "image": null,
+      "notes_chars": 138
+    },
+    {
+      "page": 5,
+      "kind": "image",
+      "chapter": 1,
+      "title": "第 1 章 · 线框：一条回答如何带出处",
+      "image": "wf-02-ai-answer.png",
+      "notes_chars": 121
+    },
+    {
+      "page": 6,
+      "kind": "bullets",
+      "chapter": 2,
+      "title": "第 2 章 目录结构与命名规则",
+      "image": null,
+      "notes_chars": 120
+    },
+    {
+      "page": 7,
+      "kind": "image",
+      "chapter": 2,
+      "title": "第 2 章 · 线框：目录树与命名示例",
+      "image": "wf-03-naming.png",
+      "notes_chars": 102
+    },
+    {
+      "page": 8,
+      "kind": "compare",
+      "chapter": 3,
+      "title": "第 3 章 · 标准一：有出处",
+      "image": null,
+      "notes_chars": 130
+    },
+    {
+      "page": 9,
+      "kind": "compare",
+      "chapter": 3,
+      "title": "第 3 章 · 标准二：有适用岗位",
+      "image": null,
+      "notes_chars": 113
+    },
+    {
+      "page": 10,
+      "kind": "compare",
+      "chapter": 3,
+      "title": "第 3 章 · 标准三：有有效期",
+      "image": null,
+      "notes_chars": 130
+    },
+    {
+      "page": 11,
+      "kind": "compare",
+      "chapter": 3,
+      "title": "第 3 章 · 标准四：一条只讲一件事",
+      "image": null,
+      "notes_chars": 115
+    },
+    {
+      "page": 12,
+      "kind": "bullets",
+      "chapter": 4,
+      "title": "第 4 章 可见范围一：全员",
+      "image": null,
+      "notes_chars": 120
+    },
+    {
+      "page": 13,
+      "kind": "bullets",
+      "chapter": 4,
+      "title": "第 4 章 可见范围二：指定岗位",
+      "image": null,
+      "notes_chars": 103
+    },
+    {
+      "page": 14,
+      "kind": "bullets",
+      "chapter": 4,
+      "title": "第 4 章 可见范围三：指定人",
+      "image": null,
+      "notes_chars": 108
+    },
+    {
+      "page": 15,
+      "kind": "image",
+      "chapter": 4,
+      "title": "第 4 章 · 线框：编辑页的可见范围与敏感提示",
+      "image": "wf-04-visibility.png",
+      "notes_chars": 100
+    },
+    {
+      "page": 16,
+      "kind": "image",
+      "chapter": 5,
+      "title": "第 5 章 · 线框：五种状态与流转规则",
+      "image": "wf-05-state-flow.png",
+      "notes_chars": 117
+    },
+    {
+      "page": 17,
+      "kind": "bullets",
+      "chapter": 5,
+      "title": "第 5 章 状态一：草稿",
+      "image": null,
+      "notes_chars": 111
+    },
+    {
+      "page": 18,
+      "kind": "bullets",
+      "chapter": 5,
+      "title": "第 5 章 状态二：待审",
+      "image": null,
+      "notes_chars": 149
+    },
+    {
+      "page": 19,
+      "kind": "bullets",
+      "chapter": 5,
+      "title": "第 5 章 状态三：已发布",
+      "image": null,
+      "notes_chars": 110
+    },
+    {
+      "page": 20,
+      "kind": "bullets",
+      "chapter": 5,
+      "title": "第 5 章 状态四：待复审",
+      "image": null,
+      "notes_chars": 105
+    },
+    {
+      "page": 21,
+      "kind": "bullets",
+      "chapter": 5,
+      "title": "第 5 章 状态五：已归档",
+      "image": null,
+      "notes_chars": 125
+    },
+    {
+      "page": 22,
+      "kind": "image",
+      "chapter": 5,
+      "title": "第 5 章 · 线框：到期前 14 天的复审提醒",
+      "image": "wf-06-review-reminder.png",
+      "notes_chars": 115
+    },
+    {
+      "page": 23,
+      "kind": "table",
+      "chapter": 6,
+      "title": "第 6 章 SOP 版本管理：小改与大改的区别",
+      "image": null,
+      "notes_chars": 143
+    },
+    {
+      "page": 24,
+      "kind": "image",
+      "chapter": 6,
+      "title": "第 6 章 · 线框：版本历史与变更通知",
+      "image": "wf-07-sop-version.png",
+      "notes_chars": 113
+    },
+    {
+      "page": 25,
+      "kind": "bullets",
+      "chapter": 7,
+      "title": "第 7 章 题库审定：AI 出题必须双审定",
+      "image": null,
+      "notes_chars": 109
+    },
+    {
+      "page": 26,
+      "kind": "image",
+      "chapter": 7,
+      "title": "第 7 章 · 线框：题库列表与审定状态",
+      "image": "wf-08-quiz-review.png",
+      "notes_chars": 131
+    },
+    {
+      "page": 27,
+      "kind": "bullets",
+      "chapter": 8,
+      "title": "第 8 章 知识萃取 Agent：两个入口与四条红线",
+      "image": null,
+      "notes_chars": 125
+    },
+    {
+      "page": 28,
+      "kind": "image",
+      "chapter": 8,
+      "title": "第 8 章 · 线框：复核队列与红线提示",
+      "image": "wf-09-extract-queue.png",
+      "notes_chars": 103
+    },
+    {
+      "page": 29,
+      "kind": "closing",
+      "chapter": null,
+      "title": "上岗检查清单与考核",
+      "image": null,
+      "notes_chars": 132
+    }
+  ]
+}

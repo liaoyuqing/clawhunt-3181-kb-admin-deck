@@ -19,8 +19,8 @@ from datetime import datetime
 from pptx import Presentation
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PPTX = ROOT / "dist" / "knowledge-admin-training-3181.pptx"
-PDF = ROOT / "dist" / "knowledge-admin-training-3181.pdf"
+PPTX = ROOT / "release" / "knowledge-admin-training-3181.pptx"
+PDF = ROOT / "release" / "knowledge-admin-training-3181.pdf"
 NOTES_MD = ROOT / "speaker-notes" / "speaker-notes.md"
 WF_DIR = ROOT / "docs" / "wireframes"
 CHECK_DIR = ROOT / "docs" / "checks"
@@ -188,7 +188,7 @@ def main():
     pics = sum(1 for s in slides for sh in s.shapes
                if sh.shape_type is not None and sh.shape_type == 13)
     wf_files = sorted(p.name for p in WF_DIR.glob("*.png"))
-    manifest = json.loads((ROOT / "dist" / "deck-manifest.json").read_text(encoding="utf-8"))
+    manifest = json.loads((ROOT / "release" / "deck-manifest.json").read_text(encoding="utf-8"))
     in_deck = {it["image"] for it in manifest["items"] if it.get("image")}
     readme = (ROOT / "README.md").read_text(encoding="utf-8") if (ROOT / "README.md").exists() else ""
     in_doc = {name for name in wf_files if name in readme}
